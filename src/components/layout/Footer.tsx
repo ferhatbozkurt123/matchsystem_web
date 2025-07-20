@@ -57,7 +57,7 @@ const Footer = () => {
                 <div className="w-12 h-12 bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg flex items-center justify-center">
                   <span className="text-white font-bold text-xl">b</span>
                 </div>
-                <span className="text-3xl font-bold text-gradient">b2match</span>
+                <span className="text-3xl font-bold text-gradient">B2BMatch</span>
               </div>
             </div>
             <p className="text-gray-300 mb-8 leading-relaxed">
@@ -151,7 +151,7 @@ const Footer = () => {
         <div className="border-t border-gray-800 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-gray-400 text-sm">
-              © 2024 b2match. Tüm hakları saklıdır.
+              © 2024 B2BMatch. Tüm hakları saklıdır.
             </p>
             <div className="flex space-x-6 mt-4 md:mt-0">
               <Link

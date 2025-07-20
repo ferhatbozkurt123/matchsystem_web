@@ -25,7 +25,7 @@ const Header = () => {
               <div className="w-10 h-10 bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg flex items-center justify-center">
                 <span className="text-white font-bold text-lg">b</span>
               </div>
-              <span className="text-2xl font-bold text-gradient">b2match</span>
+              <span className="text-2xl font-bold text-gradient">B2BMatch</span>
             </Link>
           </div>
 
@@ -51,12 +51,6 @@ const Header = () => {
             <button className="text-gray-700 hover:text-blue-600 p-2 rounded-lg hover:bg-gray-100 transition-all duration-300">
               <Globe className="h-5 w-5" />
             </button>
-            <Link
-              href="/login"
-              className="text-gray-700 hover:text-blue-600 px-4 py-2 text-sm font-medium transition-all duration-300"
-            >
-              Giriş Yap
-            </Link>
             <Link
               href="/signup"
               className="btn-primary px-6 py-2 text-sm"
@@ -95,13 +89,6 @@ const Header = () => {
                 </Link>
               ))}
               <div className="pt-4 space-y-2">
-                <Link
-                  href="/login"
-                  className="text-gray-700 hover:text-blue-600 block px-3 py-2 text-base font-medium"
-                  onClick={() => setIsMenuOpen(false)}
-                >
-                  Giriş Yap
-                </Link>
                 <Link
                   href="/signup"
                   className="bg-blue-600 text-white block px-3 py-2 rounded-md text-base font-medium hover:bg-blue-700 transition-colors"

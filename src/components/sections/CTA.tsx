@@ -28,7 +28,7 @@ const CTA = () => {
             <span className="text-yellow-300">Hazır mısınız?</span>
           </h2>
           <p className="text-xl text-blue-100 mb-10 max-w-3xl mx-auto leading-relaxed">
-            Olağanüstü deneyimler sunmak üzere b2match'e güvenen binlerce etkinlik 
+            Olağanüstü deneyimler sunmak üzere B2BMatch'e güvenen binlerce etkinlik 
             organizatörüne katılın. Bugün ücretsiz deneme başlatın ve platformumuzun 
             fark yaratabileceğini görün.
           </p>

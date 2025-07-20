@@ -11,44 +11,44 @@ export default function SolutionsPage() {
   const solutions = [
     {
       icon: Building,
-      title: 'Event Organizers',
-      description: 'Professional event management companies and conference organizers.',
-      features: ['Large-scale conferences', 'Trade shows', 'Exhibitions', 'Networking events'],
+      title: 'Etkinlik Organizatörleri',
+      description: 'Profesyonel etkinlik yönetim şirketleri ve konferans organizatörleri.',
+      features: ['Büyük ölçekli konferanslar', 'Ticaret fuarları', 'Sergiler', 'Networking etkinlikleri'],
       color: 'blue'
     },
     {
       icon: Briefcase,
-      title: 'Corporations',
-      description: 'Enterprise companies hosting internal and external events.',
-      features: ['Sales meetings', 'Product launches', 'Training sessions', 'Partner events'],
+      title: 'Şirketler',
+      description: 'İç ve dış etkinlikler düzenleyen kurumsal şirketler.',
+      features: ['Satış toplantıları', 'Ürün lansmanları', 'Eğitim seansları', 'Ortak etkinlikleri'],
       color: 'green'
     },
     {
       icon: GraduationCap,
-      title: 'Universities',
-      description: 'Educational institutions and academic conferences.',
-      features: ['Academic conferences', 'Student events', 'Research symposiums', 'Alumni gatherings'],
+      title: 'Üniversiteler',
+      description: 'Eğitim kurumları ve akademik konferanslar.',
+      features: ['Akademik konferanslar', 'Öğrenci etkinlikleri', 'Araştırma sempozyumları', 'Mezun buluşmaları'],
       color: 'purple'
     },
     {
       icon: Globe,
-      title: 'Government',
-      description: 'Public sector organizations and government agencies.',
-      features: ['Public forums', 'Policy discussions', 'International summits', 'Community events'],
+      title: 'Devlet Kurumları',
+      description: 'Kamu sektörü organizasyonları ve devlet kurumları.',
+      features: ['Halk forumları', 'Politika tartışmaları', 'Uluslararası zirveler', 'Topluluk etkinlikleri'],
       color: 'orange'
     },
     {
       icon: Users,
-      title: 'Associations',
-      description: 'Professional associations and industry groups.',
-      features: ['Annual meetings', 'Industry conferences', 'Member events', 'Workshops'],
+      title: 'Dernekler',
+      description: 'Profesyonel dernekler ve sektör grupları.',
+      features: ['Yıllık toplantılar', 'Sektör konferansları', 'Üye etkinlikleri', 'Atölye çalışmaları'],
       color: 'red'
     },
     {
       icon: Award,
-      title: 'Nonprofits',
-      description: 'Charitable organizations and community groups.',
-      features: ['Fundraising events', 'Awareness campaigns', 'Volunteer meetings', 'Community outreach'],
+      title: 'Sivil Toplum',
+      description: 'Hayır kurumları ve topluluk grupları.',
+      features: ['Bağış toplama etkinlikleri', 'Farkındalık kampanyaları', 'Gönüllü toplantıları', 'Topluluk çalışmaları'],
       color: 'indigo'
     }
   ];
@@ -72,11 +72,11 @@ export default function SolutionsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
-              Solutions for Every Industry
+              Her Sektör İçin Çözümler
             </h1>
             <p className="text-xl text-blue-100 max-w-3xl mx-auto">
-              Tailored solutions designed to meet the unique needs of your organization 
-              and industry. From small teams to enterprise corporations.
+              Organizasyonunuzun ve sektörünüzün benzersiz ihtiyaçlarını karşılamak için 
+              tasarlanmış özel çözümler. Küçük ekiplerden kurumsal şirketlere kadar.
             </p>
           </div>
         </div>
@@ -87,11 +87,11 @@ export default function SolutionsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Industry Solutions
+              Sektör Çözümleri
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Discover how b2match adapts to your specific industry requirements 
-              and business objectives.
+              B2Match'in özel sektör gereksinimlerinize ve iş hedeflerinize 
+              nasıl uyum sağladığını keşfedin.
             </p>
           </div>
 
@@ -129,36 +129,37 @@ export default function SolutionsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Success Stories
+              Başarı Hikayeleri
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              See how organizations across industries are achieving their goals with b2match
+              Farklı sektörlerdeki organizasyonların B2Match ile hedeflerine 
+              nasıl ulaştığını görün
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="bg-gray-50 rounded-xl p-8">
               <div className="text-3xl font-bold text-blue-600 mb-2">3x</div>
-              <div className="text-lg font-semibold text-gray-900 mb-2">More Attendees</div>
+              <div className="text-lg font-semibold text-gray-900 mb-2">Daha Fazla Katılımcı</div>
               <p className="text-gray-600">
-                TechCon International increased their virtual conference attendance 
-                by 300% using our hybrid platform.
+                TechCon International, hibrit platformumuzu kullanarak sanal konferans 
+                katılımını %300 artırdı.
               </p>
             </div>
             <div className="bg-gray-50 rounded-xl p-8">
               <div className="text-3xl font-bold text-blue-600 mb-2">50%</div>
-              <div className="text-lg font-semibold text-gray-900 mb-2">Cost Reduction</div>
+              <div className="text-lg font-semibold text-gray-900 mb-2">Maliyet Azalması</div>
               <p className="text-gray-600">
-                Global Industries reduced their event costs by half while 
-                improving attendee satisfaction.
+                Global Industries, katılımcı memnuniyetini artırırken etkinlik 
+                maliyetlerini yarıya indirdi.
               </p>
             </div>
             <div className="bg-gray-50 rounded-xl p-8">
               <div className="text-3xl font-bold text-blue-600 mb-2">98%</div>
-              <div className="text-lg font-semibold text-gray-900 mb-2">Satisfaction Rate</div>
+              <div className="text-lg font-semibold text-gray-900 mb-2">Memnuniyet Oranı</div>
               <p className="text-gray-600">
-                University events achieved a 98% satisfaction rate among 
-                students and faculty members.
+                Üniversite etkinlikleri, öğrenci ve öğretim üyeleri arasında 
+                %98 memnuniyet oranı elde etti.
               </p>
             </div>
           </div>
@@ -169,17 +170,17 @@ export default function SolutionsPage() {
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-            Ready to Find Your Solution?
+            Çözümünüzü Bulmaya Hazır mısınız?
           </h2>
           <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-            Let our team help you discover the perfect b2match solution for your organization.
+            Ekibimiz organizasyonunuz için mükemmel B2Match çözümünü keşfetmenize yardımcı olsun.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button className="px-8 py-4 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors">
-              Schedule Consultation
+              Danışmanlık Planla
             </button>
             <button className="px-8 py-4 border-2 border-gray-300 text-gray-700 font-semibold rounded-lg hover:border-blue-600 hover:text-blue-600 transition-colors">
-              View Case Studies
+              Vaka Çalışmalarını Görüntüle
             </button>
           </div>
         </div>

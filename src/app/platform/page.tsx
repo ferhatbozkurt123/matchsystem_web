@@ -17,49 +17,49 @@ export default function PlatformPage() {
   const platformFeatures = [
     {
       icon: Monitor,
-      title: 'Virtual Events',
-      description: 'Host engaging virtual conferences, webinars, and meetings with our advanced streaming and interactive features.',
-      features: ['HD Video Streaming', 'Interactive Polls', 'Breakout Rooms', 'Screen Sharing']
+      title: 'Sanal Etkinlikler',
+      description: 'Gelişmiş yayın ve etkileşimli özelliklerimizle etkileyici sanal konferanslar, webinarlar ve toplantılar düzenleyin.',
+      features: ['HD Video Yayını', 'Etkileşimli Anketler', 'Alt Grup Odaları', 'Ekran Paylaşımı']
     },
     {
       icon: Users,
-      title: 'Smart Networking',
-      description: 'AI-powered matchmaking connects attendees with relevant contacts, maximizing networking opportunities.',
-      features: ['AI Matchmaking', 'Business Card Exchange', 'Meeting Scheduler', 'Interest Groups']
+      title: 'Akıllı Networking',
+      description: 'Yapay zeka destekli eşleştirme, katılımcıları ilgili kişilerle bağlayarak networking fırsatlarını maksimize eder.',
+      features: ['AI Eşleştirme', 'Kartvizit Değişimi', 'Toplantı Planlayıcısı', 'İlgi Grupları']
     },
     {
       icon: MessageSquare,
-      title: 'Live Communication',
-      description: 'Real-time communication tools including chat, video calls, and breakout rooms for seamless interaction.',
-      features: ['Live Chat', 'Video Calls', 'Voice Messages', 'File Sharing']
+      title: 'Canlı İletişim',
+      description: 'Kesintisiz etkileşim için sohbet, video görüşmeleri ve alt grup odaları dahil gerçek zamanlı iletişim araçları.',
+      features: ['Canlı Sohbet', 'Video Görüşmeleri', 'Ses Mesajları', 'Dosya Paylaşımı']
     },
     {
       icon: Calendar,
-      title: 'Event Management',
-      description: 'Comprehensive tools for scheduling, registration, ticketing, and managing your entire event lifecycle.',
-      features: ['Registration System', 'Ticket Management', 'Agenda Builder', 'Speaker Management']
+      title: 'Etkinlik Yönetimi',
+      description: 'Programlama, kayıt, bilet yönetimi ve tüm etkinlik yaşam döngünüzü yönetmek için kapsamlı araçlar.',
+      features: ['Kayıt Sistemi', 'Bilet Yönetimi', 'Gündem Oluşturucu', 'Konuşmacı Yönetimi']
     },
     {
       icon: BarChart3,
-      title: 'Analytics & Insights',
-      description: 'Detailed analytics and reporting to measure engagement, track ROI, and optimize future events.',
-      features: ['Engagement Metrics', 'ROI Tracking', 'Attendee Analytics', 'Custom Reports']
+      title: 'Analitik & İçgörüler',
+      description: 'Katılımı ölçmek, ROI\'yi takip etmek ve gelecekteki etkinlikleri optimize etmek için detaylı analitik ve raporlama.',
+      features: ['Katılım Metrikleri', 'ROI Takibi', 'Katılımcı Analitikleri', 'Özel Raporlar']
     },
     {
       icon: Shield,
-      title: 'Enterprise Security',
-      description: 'Bank-level security with GDPR compliance, SSO integration, and advanced privacy controls.',
-      features: ['GDPR Compliance', 'SSO Integration', 'Data Encryption', 'Privacy Controls']
+      title: 'Kurumsal Güvenlik',
+      description: 'GDPR uyumluluğu, SSO entegrasyonu ve gelişmiş gizlilik kontrolleri ile banka seviyesinde güvenlik.',
+      features: ['GDPR Uyumluluğu', 'SSO Entegrasyonu', 'Veri Şifreleme', 'Gizlilik Kontrolleri']
     }
   ];
 
   const technicalSpecs = [
-    { icon: Video, title: 'Video Quality', value: 'Up to 4K' },
-    { icon: Mic, title: 'Audio Quality', value: 'HD Audio' },
-    { icon: Users, title: 'Concurrent Users', value: '100,000+' },
-    { icon: Globe, title: 'Languages', value: '50+' },
-    { icon: FileText, title: 'File Formats', value: 'All Major' },
-    { icon: Settings, title: 'Uptime', value: '99.9%' }
+    { icon: Video, title: 'Video Kalitesi', value: '4K\'ya kadar' },
+    { icon: Mic, title: 'Ses Kalitesi', value: 'HD Ses' },
+    { icon: Users, title: 'Eş Zamanlı Kullanıcı', value: '100,000+' },
+    { icon: Globe, title: 'Diller', value: '50+' },
+    { icon: FileText, title: 'Dosya Formatları', value: 'Tüm Ana Formatlar' },
+    { icon: Settings, title: 'Çalışma Süresi', value: '99.9%' }
   ];
 
   return (
@@ -69,11 +69,11 @@ export default function PlatformPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
-              The Complete Event Platform
+              Kapsamlı Etkinlik Platformu
             </h1>
             <p className="text-xl text-blue-100 max-w-3xl mx-auto">
-              Everything you need to create, manage, and host successful virtual, 
-              hybrid, and in-person events in one powerful platform.
+              Başarılı sanal, hibrit ve yüz yüze etkinlikler oluşturmak, yönetmek 
+              ve düzenlemek için ihtiyacınız olan her şey tek bir güçlü platformda.
             </p>
           </div>
         </div>
@@ -84,11 +84,11 @@ export default function PlatformPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Platform Features
+              Platform Özellikleri
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Discover the comprehensive tools and features that make b2match 
-              the leading choice for event organizers worldwide.
+              B2Match'i dünya çapında etkinlik organizatörlerinin önde gelen 
+              tercihi yapan kapsamlı araçları ve özellikleri keşfedin.
             </p>
           </div>
 
@@ -123,11 +123,11 @@ export default function PlatformPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Technical Specifications
+              Teknik Özellikler
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Built with enterprise-grade technology to ensure reliability, 
-              security, and performance at scale.
+              Güvenilirlik, güvenlik ve ölçeklenebilir performans sağlamak için 
+              kurumsal düzeyde teknoloji ile inşa edilmiştir.
             </p>
           </div>
 
@@ -153,17 +153,18 @@ export default function PlatformPage() {
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-            Ready to Experience the Platform?
+            Platformu Deneyimlemeye Hazır mısınız?
           </h2>
           <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-            Start your free trial today and see how b2match can transform your events.
+            Bugün ücretsiz deneme başlatın ve B2Match'in etkinliklerinizi nasıl 
+            dönüştürebileceğini görün.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button className="px-8 py-4 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors">
-              Start Free Trial
+              Ücretsiz Deneme Başlat
             </button>
             <button className="px-8 py-4 border-2 border-gray-300 text-gray-700 font-semibold rounded-lg hover:border-blue-600 hover:text-blue-600 transition-colors">
-              Schedule Demo
+              Demo Planla
             </button>
           </div>
         </div>

@@ -11,7 +11,7 @@ const Testimonials = () => {
       name: 'Ayşe Yılmaz',
       role: 'Etkinlik Direktörü',
       company: 'TechCon Türkiye',
-      content: 'b2match, yıllık konferansımızı geleneksel yüz yüze etkinlikten, 3 kat daha fazla katılımcıya ulaşan hibrit bir deneyime dönüştürdü. Ağ oluşturma özellikleri inanılmaz!',
+      content: 'B2BMatch, yıllık konferansımızı geleneksel yüz yüze etkinlikten, 3 kat daha fazla katılımcıya ulaşan hibrit bir deneyime dönüştürdü. Ağ oluşturma özellikleri inanılmaz!',
       rating: 5,
       avatar: '/api/placeholder/60/60'
     },
@@ -19,7 +19,7 @@ const Testimonials = () => {
       name: 'Mehmet Kaya',
       role: 'CEO',
       company: 'StartupHub',
-      content: 'Platformun kullanım kolaylığı ve kapsamlı özellikleri, sanal startup pitch yarışmamızı büyük bir başarı haline getirdi. Gelecekteki etkinliklerimiz için kesinlikle b2match kullanacağız.',
+      content: 'Platformun kullanım kolaylığı ve kapsamlı özellikleri, sanal startup pitch yarışmamızı büyük bir başarı haline getirdi. Gelecekteki etkinliklerimiz için kesinlikle B2BMatch kullanacağız.',
       rating: 5,
       avatar: '/api/placeholder/60/60'
     },
@@ -27,7 +27,7 @@ const Testimonials = () => {
       name: 'Elif Demir',
       role: 'Pazarlama Müdürü',
       company: 'Global Endüstriler',
-      content: 'b2match, yüz yüze etkinliklerin heyecanını koruyan etkileyici sanal fuarlar oluşturmamıza yardımcı oldu. Analitikler pazarlama stratejimiz için değerli içgörüler sağladı.',
+      content: 'B2BMatch, yüz yüze etkinliklerin heyecanını koruyan etkileyici sanal fuarlar oluşturmamıza yardımcı oldu. Analitikler pazarlama stratejimiz için değerli içgörüler sağladı.',
       rating: 5,
       avatar: '/api/placeholder/60/60'
     },
@@ -69,7 +69,7 @@ const Testimonials = () => {
             Tarafından Güvenilir
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            Müşterilerimizin b2match deneyimleri hakkında ne söylediklerini görün
+            Müşterilerimizin B2BMatch deneyimleri hakkında ne söylediklerini görün
           </p>
         </div>
 

@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "b2match - Leading Platform for Virtual, Hybrid & In-Person Events",
-  description: "Connect, network, and grow your business with b2match's comprehensive event management platform. From virtual conferences to hybrid exhibitions, we've got you covered.",
+  title: "B2BMatch - Leading Platform for Virtual, Hybrid & In-Person Events",
+  description: "Connect, network, and grow your business with B2BMatch's comprehensive event management platform. From virtual conferences to hybrid exhibitions, we've got you covered.",
 };
 
 export default function RootLayout({

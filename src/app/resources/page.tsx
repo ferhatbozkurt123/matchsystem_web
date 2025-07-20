@@ -12,42 +12,42 @@ export default function ResourcesPage() {
     {
       icon: FileText,
       title: 'Blog',
-      description: 'Latest insights, tips, and industry trends for event organizers.',
+      description: 'Etkinlik organizatörleri için en son içgörüler, ipuçları ve sektör trendleri.',
       link: '/blog',
       color: 'blue'
     },
     {
       icon: BookOpen,
-      title: 'Documentation',
-      description: 'Comprehensive guides and tutorials to help you get the most out of b2match.',
+      title: 'Dokümantasyon',
+      description: 'B2Match\'ten en iyi şekilde yararlanmanıza yardımcı olacak kapsamlı rehberler ve öğreticiler.',
       link: '/docs',
       color: 'green'
     },
     {
       icon: Video,
-      title: 'Webinars',
-      description: 'Live and recorded webinars covering best practices and platform features.',
+      title: 'Webinarlar',
+      description: 'En iyi uygulamalar ve platform özelliklerini kapsayan canlı ve kayıtlı webinarlar.',
       link: '/webinars',
       color: 'purple'
     },
     {
       icon: MessageSquare,
-      title: 'Support Center',
-      description: 'Get help with your questions and technical issues.',
+      title: 'Destek Merkezi',
+      description: 'Sorularınız ve teknik sorunlarınız için yardım alın.',
       link: '/support',
       color: 'orange'
     },
     {
       icon: Download,
-      title: 'Case Studies',
-      description: 'Real-world examples of how organizations succeed with b2match.',
+      title: 'Vaka Çalışmaları',
+      description: 'Organizasyonların B2Match ile nasıl başarılı olduğuna dair gerçek dünya örnekleri.',
       link: '/case-studies',
       color: 'red'
     },
     {
       icon: ExternalLink,
-      title: 'API Documentation',
-      description: 'Technical documentation for developers and integrators.',
+      title: 'API Dokümantasyonu',
+      description: 'Geliştiriciler ve entegratörler için teknik dokümantasyon.',
       link: '/api-docs',
       color: 'indigo'
     }
@@ -55,20 +55,20 @@ export default function ResourcesPage() {
 
   const recentPosts = [
     {
-      title: '10 Tips for Hosting Successful Virtual Conferences',
-      excerpt: 'Learn the best practices for creating engaging virtual events that keep attendees connected and motivated.',
+      title: 'Başarılı Sanal Konferanslar Düzenlemenin 10 İpucu',
+      excerpt: 'Katılımcıları bağlı ve motive tutan etkileyici sanal etkinlikler oluşturmanın en iyi uygulamalarını öğrenin.',
       date: '2024-01-15',
-      category: 'Best Practices'
+      category: 'En İyi Uygulamalar'
     },
     {
-      title: 'The Future of Hybrid Events: What to Expect in 2024',
-      excerpt: 'Discover the latest trends and technologies shaping the future of hybrid event experiences.',
+      title: 'Hibrit Etkinliklerin Geleceği: 2024\'te Neler Bekleniyor',
+      excerpt: 'Hibrit etkinlik deneyimlerinin geleceğini şekillendiren en son trendleri ve teknolojileri keşfedin.',
       date: '2024-01-10',
-      category: 'Industry Trends'
+      category: 'Sektör Trendleri'
     },
     {
-      title: 'Maximizing Networking Opportunities in Virtual Events',
-      excerpt: 'Strategies to help attendees build meaningful connections in digital environments.',
+      title: 'Sanal Etkinliklerde Networking Fırsatlarını Maksimize Etme',
+      excerpt: 'Katılımcıların dijital ortamlarda anlamlı bağlantılar kurmasına yardımcı olan stratejiler.',
       date: '2024-01-05',
       category: 'Networking'
     }
@@ -93,11 +93,11 @@ export default function ResourcesPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
-              Resources & Support
+              Kaynaklar & Destek
             </h1>
             <p className="text-xl text-blue-100 max-w-3xl mx-auto">
-              Everything you need to succeed with b2match. From getting started guides 
-              to advanced tips and best practices.
+              B2Match ile başarılı olmak için ihtiyacınız olan her şey. Başlangıç rehberlerinden 
+              gelişmiş ipuçları ve en iyi uygulamalara kadar.
             </p>
           </div>
         </div>
@@ -108,10 +108,11 @@ export default function ResourcesPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Helpful Resources
+              Faydalı Kaynaklar
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Access our comprehensive library of resources to help you make the most of b2match
+              B2Match\'ten en iyi şekilde yararlanmanıza yardımcı olacak kapsamlı kaynak 
+              kütüphanemize erişin
             </p>
           </div>
 
@@ -134,7 +135,7 @@ export default function ResourcesPage() {
                   href={resource.link}
                   className="inline-flex items-center text-blue-600 hover:text-blue-700 font-medium"
                 >
-                  Learn More
+                  Daha Fazla Bilgi
                   <ExternalLink className="ml-2 h-4 w-4" />
                 </a>
               </div>
@@ -148,10 +149,10 @@ export default function ResourcesPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Latest from Our Blog
+              Blogumuzdan En Son Yazılar
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Stay updated with the latest insights, tips, and industry trends
+              En son içgörüler, ipuçları ve sektör trendleri ile güncel kalın
             </p>
           </div>
 
@@ -175,7 +176,7 @@ export default function ResourcesPage() {
                     href="#"
                     className="text-blue-600 hover:text-blue-700 font-medium text-sm"
                   >
-                    Read More →
+                    Devamını Oku →
                   </a>
                 </div>
               </div>
@@ -187,7 +188,7 @@ export default function ResourcesPage() {
               href="/blog"
               className="inline-flex items-center px-6 py-3 border-2 border-blue-600 text-blue-600 font-semibold rounded-lg hover:bg-blue-600 hover:text-white transition-colors"
             >
-              View All Posts
+              Tüm Yazıları Görüntüle
             </a>
           </div>
         </div>
@@ -198,10 +199,10 @@ export default function ResourcesPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Need Help?
+              Yardıma mı İhtiyacınız Var?
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Our support team is here to help you succeed with b2match
+              Destek ekibimiz B2Match ile başarılı olmanıza yardımcı olmak için burada
             </p>
           </div>
 
@@ -211,13 +212,13 @@ export default function ResourcesPage() {
                 <MessageSquare className="h-8 w-8" />
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-4">
-                Live Chat
+                Canlı Sohbet
               </h3>
               <p className="text-gray-600 mb-4">
-                Get instant help from our support team during business hours.
+                Mesai saatleri içinde destek ekibimizden anında yardım alın.
               </p>
               <button className="text-blue-600 hover:text-blue-700 font-medium">
-                Start Chat
+                Sohbeti Başlat
               </button>
             </div>
 
@@ -226,13 +227,13 @@ export default function ResourcesPage() {
                 <FileText className="h-8 w-8" />
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-4">
-                Knowledge Base
+                Bilgi Bankası
               </h3>
               <p className="text-gray-600 mb-4">
-                Search our comprehensive knowledge base for quick answers.
+                Hızlı cevaplar için kapsamlı bilgi bankamızı arayın.
               </p>
               <button className="text-green-600 hover:text-green-700 font-medium">
-                Browse Articles
+                Makaleleri Gözden Geçir
               </button>
             </div>
 
@@ -241,13 +242,13 @@ export default function ResourcesPage() {
                 <Video className="h-8 w-8" />
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-4">
-                Video Tutorials
+                Video Öğreticiler
               </h3>
               <p className="text-gray-600 mb-4">
-                Watch step-by-step tutorials to master b2match features.
+                B2Match özelliklerini öğrenmek için adım adım öğreticileri izleyin.
               </p>
               <button className="text-purple-600 hover:text-purple-700 font-medium">
-                Watch Videos
+                Videoları İzle
               </button>
             </div>
           </div>

@@ -8,58 +8,58 @@ export default function PricingPage() {
 
   const plans = [
     {
-      name: 'Starter',
+      name: 'Başlangıç',
       price: isAnnual ? 99 : 119,
-      description: 'Perfect for small events and teams getting started',
+      description: 'Küçük etkinlikler ve başlangıç yapan ekipler için mükemmel',
       features: [
-        'Up to 100 attendees',
-        'Basic networking features',
-        'Email support',
-        'Standard templates',
-        'Basic analytics',
-        'Mobile app access'
+        '100 katılımcıya kadar',
+        'Temel networking özellikleri',
+        'E-posta desteği',
+        'Standart şablonlar',
+        'Temel analitikler',
+        'Mobil uygulama erişimi'
       ],
       notIncluded: [
-        'Advanced matchmaking',
-        'Custom branding',
-        'Priority support',
-        'Advanced analytics'
+        'Gelişmiş eşleştirme',
+        'Özel markalama',
+        'Öncelikli destek',
+        'Gelişmiş analitikler'
       ],
       popular: false
     },
     {
-      name: 'Professional',
+      name: 'Profesyonel',
       price: isAnnual ? 299 : 359,
-      description: 'Ideal for growing businesses and larger events',
+      description: 'Büyüyen işletmeler ve büyük etkinlikler için ideal',
       features: [
-        'Up to 1,000 attendees',
-        'Advanced networking & matchmaking',
-        'Priority support',
-        'Custom branding',
-        'Advanced analytics',
-        'API access',
-        'White-label options',
-        'Multi-language support'
+        '1.000 katılımcıya kadar',
+        'Gelişmiş networking ve eşleştirme',
+        'Öncelikli destek',
+        'Özel markalama',
+        'Gelişmiş analitikler',
+        'API erişimi',
+        'White-label seçenekleri',
+        'Çok dilli destek'
       ],
       notIncluded: [
-        'Enterprise security',
-        'Dedicated account manager'
+        'Kurumsal güvenlik',
+        'Özel hesap yöneticisi'
       ],
       popular: true
     },
     {
-      name: 'Enterprise',
-      price: 'Custom',
-      description: 'For large organizations with complex requirements',
+      name: 'Kurumsal',
+      price: 'Özel',
+      description: 'Karmaşık gereksinimleri olan büyük organizasyonlar için',
       features: [
-        'Unlimited attendees',
-        'Enterprise security & compliance',
-        'Dedicated account manager',
-        'Custom integrations',
-        'Advanced reporting',
-        'SSO integration',
-        'Custom development',
-        '24/7 phone support'
+        'Sınırsız katılımcı',
+        'Kurumsal güvenlik ve uyumluluk',
+        'Özel hesap yöneticisi',
+        'Özel entegrasyonlar',
+        'Gelişmiş raporlama',
+        'SSO entegrasyonu',
+        'Özel geliştirme',
+        '7/24 telefon desteği'
       ],
       notIncluded: [],
       popular: false
@@ -73,11 +73,11 @@ export default function PricingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
-              Simple, Transparent Pricing
+              Basit, Şeffaf Fiyatlandırma
             </h1>
             <p className="text-xl text-blue-100 max-w-3xl mx-auto">
-              Choose the plan that best fits your event needs. 
-              All plans include a 14-day free trial.
+              Etkinlik ihtiyaçlarınıza en uygun planı seçin. 
+              Tüm planlar 14 günlük ücretsiz deneme içerir.
             </p>
           </div>
         </div>
@@ -88,7 +88,7 @@ export default function PricingPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-center items-center space-x-4 mb-8">
             <span className={`text-lg ${!isAnnual ? 'text-gray-900' : 'text-gray-500'}`}>
-              Monthly
+              Aylık
             </span>
             <button
               onClick={() => setIsAnnual(!isAnnual)}
@@ -103,11 +103,11 @@ export default function PricingPage() {
               />
             </button>
             <span className={`text-lg ${isAnnual ? 'text-gray-900' : 'text-gray-500'}`}>
-              Annual
+              Yıllık
             </span>
             {isAnnual && (
               <span className="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">
-                Save 20%
+                %20 Tasarruf
               </span>
             )}
           </div>
@@ -127,9 +127,9 @@ export default function PricingPage() {
               >
                 {plan.popular && (
                   <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
-                    <span className="bg-blue-600 text-white px-4 py-2 rounded-full text-sm font-medium">
-                      Most Popular
-                    </span>
+                                      <span className="bg-blue-600 text-white px-4 py-2 rounded-full text-sm font-medium">
+                    En Popüler
+                  </span>
                   </div>
                 )}
 
@@ -146,7 +146,7 @@ export default function PricingPage() {
                         <span className="text-4xl font-bold text-gray-900">
                           ${plan.price}
                         </span>
-                        <span className="text-gray-600">/month</span>
+                        <span className="text-gray-600">/ay</span>
                       </div>
                     ) : (
                       <div className="text-4xl font-bold text-gray-900">
@@ -161,12 +161,12 @@ export default function PricingPage() {
                         : 'bg-gray-100 text-gray-900 hover:bg-gray-200'
                     }`}
                   >
-                    {plan.name === 'Enterprise' ? 'Contact Sales' : 'Start Free Trial'}
+                    {plan.name === 'Kurumsal' ? 'Satış İle İletişim' : 'Ücretsiz Deneme Başlat'}
                   </button>
                 </div>
 
                 <div className="space-y-4">
-                  <h4 className="font-semibold text-gray-900">What's included:</h4>
+                  <h4 className="font-semibold text-gray-900">Dahil olanlar:</h4>
                   <ul className="space-y-3">
                     {plan.features.map((feature, idx) => (
                       <li key={idx} className="flex items-center">
@@ -178,7 +178,7 @@ export default function PricingPage() {
 
                   {plan.notIncluded.length > 0 && (
                     <>
-                      <h4 className="font-semibold text-gray-900 mt-6">Not included:</h4>
+                      <h4 className="font-semibold text-gray-900 mt-6">Dahil olmayanlar:</h4>
                       <ul className="space-y-3">
                         {plan.notIncluded.map((feature, idx) => (
                           <li key={idx} className="flex items-center">
@@ -201,44 +201,44 @@ export default function PricingPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Frequently Asked Questions
+              Sık Sorulan Sorular
             </h2>
           </div>
 
           <div className="space-y-8">
             <div>
               <h3 className="text-lg font-semibold text-gray-900 mb-2">
-                Can I change my plan later?
+                Planımı daha sonra değiştirebilir miyim?
               </h3>
               <p className="text-gray-600">
-                Yes, you can upgrade or downgrade your plan at any time. Changes will be prorated based on your billing cycle.
+                Evet, planınızı istediğiniz zaman yükseltebilir veya düşürebilirsiniz. Değişiklikler fatura döngünüze göre orantılı olarak hesaplanır.
               </p>
             </div>
 
             <div>
               <h3 className="text-lg font-semibold text-gray-900 mb-2">
-                What's included in the free trial?
+                Ücretsiz deneme sürümünde neler dahil?
               </h3>
               <p className="text-gray-600">
-                The 14-day free trial includes all features of the Professional plan, so you can fully experience the platform before committing.
+                14 günlük ücretsiz deneme, Profesyonel planın tüm özelliklerini içerir, böylece taahhüt etmeden önce platformu tam olarak deneyimleyebilirsiniz.
               </p>
             </div>
 
             <div>
               <h3 className="text-lg font-semibold text-gray-900 mb-2">
-                Do you offer custom pricing for nonprofits?
+                Sivil toplum kuruluşları için özel fiyatlandırma sunuyor musunuz?
               </h3>
               <p className="text-gray-600">
-                Yes, we offer special pricing for educational institutions and nonprofit organizations. Contact our sales team for details.
+                Evet, eğitim kurumları ve sivil toplum kuruluşları için özel fiyatlandırma sunuyoruz. Detaylar için satış ekibimizle iletişime geçin.
               </p>
             </div>
 
             <div>
               <h3 className="text-lg font-semibold text-gray-900 mb-2">
-                Is there a setup fee?
+                Kurulum ücreti var mı?
               </h3>
               <p className="text-gray-600">
-                No setup fees for Starter and Professional plans. Enterprise plans may include implementation services.
+                Başlangıç ve Profesyonel planlar için kurulum ücreti yoktur. Kurumsal planlar uygulama hizmetlerini içerebilir.
               </p>
             </div>
           </div>
@@ -252,7 +252,7 @@ export default function PricingPage() {
             Ready to Get Started?
           </h2>
           <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-            Start your free trial today and see how b2match can transform your events.
+                            Start your free trial today and see how B2BMatch can transform your events.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button className="px-8 py-4 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors">

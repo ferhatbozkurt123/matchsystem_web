@@ -38,7 +38,7 @@ export default function LoginPage() {
             <div className="w-12 h-12 bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg flex items-center justify-center">
               <span className="text-white font-bold text-xl">b</span>
             </div>
-            <span className="text-3xl font-bold text-gradient">b2match</span>
+            <span className="text-3xl font-bold text-gradient">B2BMatch</span>
           </Link>
           <h2 className="text-3xl font-bold text-gray-900 mb-2">
             Tekrar Hoş Geldiniz
