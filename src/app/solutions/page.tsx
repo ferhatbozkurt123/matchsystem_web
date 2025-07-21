@@ -90,7 +90,7 @@ export default function SolutionsPage() {
               Sektör Çözümleri
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              B2Match'in özel sektör gereksinimlerinize ve iş hedeflerinize 
+              B2BMatch&apos;in özel sektör gereksinimlerinize ve iş hedeflerinize 
               nasıl uyum sağladığını keşfedin.
             </p>
           </div>

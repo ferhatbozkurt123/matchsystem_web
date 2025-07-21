@@ -1,6 +1,6 @@
 'use client'
 
-import { ArrowRight, Mail, Phone, MapPin, Clock, Send, Building, Globe, MessageCircle, Play } from 'lucide-react'
+import { ArrowRight, Mail, Phone, MapPin, Clock, Send, Building, Globe, Play } from 'lucide-react'
 import Link from 'next/link'
 
 export default function SignupPage() {
@@ -51,10 +51,10 @@ export default function SignupPage() {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
           <div className="text-center">
             <h1 className="text-4xl md:text-6xl font-bold mb-6">
-              B2BMatch'e Başlayın
+              B2BMatch&apos;e Başlayın
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-blue-100 max-w-3xl mx-auto">
-              Etkinlik teknolojilerinin gücünü keşfedin. 
+              B2BMatch&apos;in gücünü keşfedin. 
               Demo talep edin ve size özel çözümlerimizi görün.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -257,7 +257,7 @@ export default function SignupPage() {
             Hemen Başlayın
           </h2>
           <p className="text-xl mb-8 text-blue-100">
-            Etkinlik teknolojilerinin gücünü keşfedin. 
+            B2BMatch&apos;in gücünü keşfedin. 
             Demo talep edin ve size özel çözümlerimizi görün.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

@@ -182,7 +182,7 @@ export default function TermsPage() {
               <div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-4">5. Fikri Mülkiyet</h3>
                 <p className="text-gray-600 mb-4">
-                  Platform ve içerikleri B2Match'in fikri mülkiyeti altındadır. 
+                  Platform ve içerikleri B2BMatch&apos;in fikri mülkiyeti altındadır. 
                   Platform içeriklerini izinsiz kopyalama, dağıtma veya değiştirme yasaktır.
                 </p>
               </div>

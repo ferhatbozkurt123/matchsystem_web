@@ -13,7 +13,6 @@ import {
   Play,
   Building,
   Target,
-  Globe
 } from 'lucide-react';
 
 export default function EventOrganizersPage() {
@@ -296,7 +295,7 @@ export default function EventOrganizersPage() {
                   <div className="text-sm text-gray-600">{story.metricLabel}</div>
                 </div>
                 <h3 className="font-semibold text-gray-900 mb-3">{story.name}</h3>
-                <p className="text-gray-700 italic">"{story.story}"</p>
+                <p className="text-gray-700 italic">&quot;{story.story}&quot;</p>
               </div>
             ))}
           </div>
