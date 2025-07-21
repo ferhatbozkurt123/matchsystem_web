@@ -110,7 +110,7 @@ export default function ResourcesPage() {
               Faydalı Kaynaklar
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              B2Match\'ten en iyi şekilde yararlanmanıza yardımcı olacak kapsamlı kaynak 
+              B2Match&apos;ten en iyi şekilde yararlanmanıza yardımcı olacak kapsamlı kaynak 
               kütüphanemize erişin
             </p>
           </div>
