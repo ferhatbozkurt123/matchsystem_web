@@ -6,7 +6,6 @@ import {
   BarChart3, 
   Shield,
   Globe,
-  Zap,
   Video,
   Mic,
   FileText,

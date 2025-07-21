@@ -356,7 +356,7 @@ export default function NetworkingPage() {
                     <p className="text-gray-600 text-sm">{story.role}</p>
                   </div>
                 </div>
-                <p className="text-gray-700 italic">"{story.story}"</p>
+                <p className="text-gray-700 italic">&quot;{story.story}&quot;</p>
               </div>
             ))}
           </div>

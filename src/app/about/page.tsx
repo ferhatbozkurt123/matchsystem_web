@@ -92,7 +92,7 @@ export default function AboutPage() {
                 Misyonumuz
               </h2>
               <p className="text-lg text-gray-600 mb-6">
-                B2Match'te, anlamlı bağlantıların iş büyümesini tetiklediğine inanıyoruz. 
+                B2Match&apos;te, anlamlı bağlantıların iş büyümesini tetiklediğine inanıyoruz. 
                 Misyonumuz, önemli etkinlikleri oluşturmak, yönetmek ve katılmak için 
                 en gelişmiş ve kullanıcı dostu platformu sağlamaktır.
               </p>
@@ -191,7 +191,7 @@ export default function AboutPage() {
               Liderlik Ekibimizle Tanışın
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              B2Match'in başarısının arkasındaki tutkulu ekip
+              B2Match&apos;in başarısının arkasındaki tutkulu ekip
             </p>
           </div>
 
@@ -222,7 +222,7 @@ export default function AboutPage() {
           </h2>
           <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
             Etkinliklerin geleceğini deneyimlemeye hazır mısınız? Bugün ücretsiz deneme başlatın 
-            ve B2Match'in işinizi nasıl dönüştürebileceğini görün.
+            ve B2Match&apos;in işinizi nasıl dönüştürebileceğini görün.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button className="px-8 py-4 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors">

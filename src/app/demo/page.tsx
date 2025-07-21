@@ -69,7 +69,7 @@ export default function DemoPage() {
             Demo Planlayın
           </h1>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            B2BMatch'in etkinliklerinizi nasıl dönüştürebileceğini görün. Uzmanlarımızla 
+            B2BMatch&apos;in etkinliklerinizi nasıl dönüştürebileceğini görün. Uzmanlarımızla 
             kişiselleştirilmiş bir demo planlayın ve ihtiyaçlarınız için mükemmel çözümü keşfedin.
           </p>
         </div>
