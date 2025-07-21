@@ -125,8 +125,7 @@ export default function PlatformPage() {
               Teknik Özellikler
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Güvenilirlik, güvenlik ve ölçeklenebilir performans sağlamak için 
-              kurumsal düzeyde teknoloji ile inşa edilmiştir.
+              B2BMatch&apos;in teknik altyapısı, güvenlik ve ölçeklenebilirlik için tasarlanmıştır.
             </p>
           </div>
 
@@ -155,8 +154,7 @@ export default function PlatformPage() {
             Platformu Deneyimlemeye Hazır mısınız?
           </h2>
           <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-            Bugün ücretsiz deneme başlatın ve B2Match'in etkinliklerinizi nasıl 
-            dönüştürebileceğini görün.
+            B2BMatch&apos;in gelişmiş özellikleriyle etkinliklerinizi bir üst seviyeye taşıyın.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button className="px-8 py-4 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors">
