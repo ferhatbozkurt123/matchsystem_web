@@ -230,7 +230,7 @@ export default function SignupPage() {
               Ofisimiz
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              İstanbul'da merkezi konumda bulunan ofisimizi ziyaret edebilirsiniz
+              İstanbul&apos;da merkezi konumda bulunan ofisimizi ziyaret edebilirsiniz
             </p>
           </div>
           

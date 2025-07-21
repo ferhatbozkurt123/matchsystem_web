@@ -102,8 +102,8 @@ export default function AboutPage() {
                 deneyimler sunmaya kararlıyız.
               </p>
               <p className="text-lg text-gray-600">
-                2015'te kurulan şirketimiz, küçük bir startup'tan etkinlik teknolojisinde 
-                küresel bir lidere dönüştü ve 150'den fazla ülkede müşterilere hizmet veriyor.
+                2015&apos;te kurulan şirketimiz, küçük bir startup&apos;tan etkinlik teknolojisinde 
+                küresel bir lidere dönüştü ve 150&apos;den fazla ülkede müşterilere hizmet veriyor.
               </p>
             </div>
             <div className="bg-white rounded-2xl shadow-lg p-8">
