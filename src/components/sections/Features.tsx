@@ -129,7 +129,7 @@ const Features = () => {
                 Etkinliklerinizi Dönüştürmeye Hazır mısınız?
               </h3>
               <p className="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
-                Katılımcıları için olağanüstü deneyimler sunmak üzere B2BMatch'e güvenen 
+                Katılımcıları için olağanüstü deneyimler sunmak üzere B2BMatch&apos;e güvenen 
                 binlerce etkinlik organizatörüne katılın.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">

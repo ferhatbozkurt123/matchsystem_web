@@ -89,7 +89,7 @@ const Testimonials = () => {
                   ))}
                 </div>
                 <blockquote className="text-xl md:text-2xl text-gray-700 leading-relaxed mb-8 font-medium">
-                  "{testimonials[currentIndex].content}"
+                  &quot;{testimonials[currentIndex].content}&quot;
                 </blockquote>
                 <div className="flex items-center">
                   <div className="w-16 h-16 bg-gradient-to-r from-gray-300 to-gray-400 rounded-full mr-6 flex items-center justify-center">
