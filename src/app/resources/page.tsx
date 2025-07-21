@@ -96,8 +96,7 @@ export default function ResourcesPage() {
               Kaynaklar & Destek
             </h1>
             <p className="text-xl text-blue-100 max-w-3xl mx-auto">
-              B2Match ile başarılı olmak için ihtiyacınız olan her şey. Başlangıç rehberlerinden 
-              gelişmiş ipuçları ve en iyi uygulamalara kadar.
+              B2Match&apos;in sunduğu kaynaklar ve rehberlerle işinizi büyütün.
             </p>
           </div>
         </div>

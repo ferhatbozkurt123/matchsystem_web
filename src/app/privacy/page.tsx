@@ -1,6 +1,6 @@
 'use client'
 
-import { Shield, Eye, Lock, Users, Calendar, FileText, ArrowRight } from 'lucide-react'
+import { Eye, Lock, Users, Calendar, ArrowRight } from 'lucide-react'
 import Link from 'next/link'
 
 export default function PrivacyPage() {

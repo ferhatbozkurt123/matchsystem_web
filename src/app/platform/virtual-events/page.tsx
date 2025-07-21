@@ -9,7 +9,6 @@ import {
   Calendar, 
   BarChart3, 
   Globe,
-  Zap,
   CheckCircle,
   ArrowRight,
   Play

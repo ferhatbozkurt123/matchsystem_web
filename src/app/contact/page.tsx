@@ -1,6 +1,6 @@
 'use client'
 
-import { ArrowRight, MapPin, Clock, Users, Heart, Zap, Award, Mail, Phone, Building, Send } from 'lucide-react'
+import { ArrowRight, MapPin, Clock, Mail, Phone, Building, Send } from 'lucide-react'
 import Link from 'next/link'
 
 export default function ContactPage() {
@@ -216,7 +216,7 @@ export default function ContactPage() {
               Ofisimiz
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              İstanbul'da merkezi konumda bulunan ofisimizi ziyaret edebilirsiniz
+              İstanbul&apos;da merkezi konumda bulunan ofisimizi ziyaret edebilirsiniz
             </p>
           </div>
           
