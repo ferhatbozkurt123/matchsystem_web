@@ -86,7 +86,7 @@ export default function PlatformPage() {
               Platform Özellikleri
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              B2Match'i dünya çapında etkinlik organizatörlerinin önde gelen 
+              B2Match&apos;i dünya çapında etkinlik organizatörlerinin önde gelen 
               tercihi yapan kapsamlı araçları ve özellikleri keşfedin.
             </p>
           </div>
