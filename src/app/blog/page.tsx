@@ -2,12 +2,9 @@
 
 import Link from 'next/link';
 import { 
-  Calendar, 
-  User, 
   Clock, 
   ArrowRight,
-  Search,
-  Filter
+  Search
 } from 'lucide-react';
 
 export default function BlogPage() {

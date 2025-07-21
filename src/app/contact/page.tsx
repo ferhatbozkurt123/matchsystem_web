@@ -1,6 +1,6 @@
 'use client'
 
-import { ArrowRight, Mail, Phone, MapPin, Clock, Send, Building, Globe, MessageCircle } from 'lucide-react'
+import { ArrowRight, MapPin, Clock, Users, Heart, Zap, Award, Mail, Phone, Building, Send } from 'lucide-react'
 import Link from 'next/link'
 
 export default function ContactPage() {
